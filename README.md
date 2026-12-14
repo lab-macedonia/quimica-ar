@@ -84,3 +84,6 @@ quimica-ar/
 ---
 
 © 2025 Laboratorio MACEDONIA · LabTec UMCE · Todos los derechos reservados
+## Privacidad
+
+Los sitios publicados miden visitas de forma anónima con [GoatCounter](https://www.goatcounter.com/), sin cookies ni datos personales.
